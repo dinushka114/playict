@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>PlayICT | ICT classes for GCE O/L and A/L</title>
+    <meta name="description"
+        content="Small ICT classes in Sinhala and English for GCE O/L and A/L students in Sri Lanka, taught by a practising software engineer. Take the free 10-question ICT quiz. First class free.">
+    <meta name="theme-color" content="#2a38e0">
+
+    <!-- If the site address ever changes, update the next 3 tags.
+         WhatsApp and Facebook need the full address to show the share image. -->
+    <link rel="canonical" href="https://playict.com/">
+    <meta property="og:url" content="https://playict.com/">
+    <meta property="og:image" content="https://playict.com/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="PlayICT: O/L and A/L ICT classes in Sinhala and English. First class free.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PlayICT">
+    <meta property="og:title" content="What's your ICT level? Take the 10-question quiz">
+    <meta property="og:description"
+        content="O/L and A/L ICT classes in Sinhala and English. Test yourself, then join your first class free.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Hanken+Grotesk:wght@400;600&family=Yaldevi:wght@400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>try { var th = localStorage.getItem('pi-theme'); if (th) document.documentElement.setAttribute('data-theme', th) } catch (e) { }</script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Which medium are the classes in?", "acceptedAnswer": {"@type": "Answer", "text": "Sinhala or English. Tell us which you prefer when you join."}},
+        {"@type": "Question", "name": "Can my child join online?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Online classes run on Zoom, and enrolled students can get the recording."}},
+        {"@type": "Question", "name": "Will you cover past papers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We solve past papers all year, not only before the exam."}},
+        {"@type": "Question", "name": "Who teaches the classes?", "acceptedAnswer": {"@type": "Answer", "text": "A practising software engineer, so Python, SQL, networking and systems design are explained with real-world examples."}},
+        {"@type": "Question", "name": "How do parents get progress updates?", "acceptedAnswer": {"@type": "Answer", "text": "A short progress message on WhatsApp every month, with marks from the model papers."}},
+        {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "By cash or bank transfer at the start of each month."}}
+      ]
+    }
+    </script>
+</head>
+
+<body id="top">
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <details class="draft" id="draft" hidden>
+        <summary></summary>
+        <ul></ul>
+    </details>
+
+    <header class="head">
+        <div class="wrap bar">
+            <a class="brand" href="#top" aria-label="PlayICT">
+                <svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#b89400" d="M0 9h40v22a9 9 0 0 1-9 9H9a9 9 0 0 1-9-9z"/><rect width="40" height="35" rx="9" fill="#ffd426"/><path fill="#12143a" d="M14 9.5v16a1.5 1.5 0 0 0 2.3 1.3l12.4-8a1.5 1.5 0 0 0 0-2.6l-12.4-8A1.5 1.5 0 0 0 14 9.5z"/></svg>
+                <span>PlayICT</span></a>
+            <nav id="nav">
+                <a href="#quiz" data-i18n="nQuiz">Quiz</a>
+                <a href="#classes" data-i18n="nClasses">Classes</a>
+                <a href="#timetable" data-i18n="nTimetable">Timetable</a>
+                <a href="#fees" data-i18n="nFees">Fees</a>
+                <a href="#syllabus" data-i18n="nSyllabus">Syllabus</a>
+                <a href="#faq" data-i18n="nFaq">FAQ</a>
+            </nav>
+            <div class="ctl">
+                <button class="mini" id="langBtn" type="button" lang="si" hidden>සිංහල</button>
+                <button class="mini ico" id="themeBtn" type="button" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 2.5a7.5 7.5 0 0 1 0 15z"/></svg></button>
+                <button class="mini ico" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="l1" d="M3 6h14"/><path class="l2" d="M3 14h14"/></svg></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="hero">
+            <div class="wrap herogrid">
+                <div>
+                    <h1 data-i18n="h1">Learn ICT by doing it.</h1>
+                    <p data-i18n="heroP">Small O/L and A/L classes in Sinhala and English, taught by a practising software engineer.</p>
+                    <div class="row">
+                        <a class="btn" href="#join" data-i18n="bJoin">Join a free class</a>
+                        <a class="btn line" href="#quiz" data-i18n="bQuiz">Test your level</a>
+                    </div>
+                </div>
+
+                <div class="lab" id="lab">
+                    <div class="tabs" role="tablist" aria-label="Lab">
+                        <button class="tab" role="tab" type="button" id="tabBin" aria-selected="true" aria-controls="pBin" data-i18n="tBin">Binary</button>
+                        <button class="tab" role="tab" type="button" id="tabGate" aria-selected="false" aria-controls="pGate" tabindex="-1" data-i18n="tGate">Logic gates</button>
+                    </div>
+
+                    <div id="pBin" role="tabpanel" aria-labelledby="tabBin">
+                        <h2 data-i18n="labBin">Build a number in binary</h2>
+                        <p class="sub" data-i18n="labBinS">Tap a switch to turn that bit on or off.</p>
+                        <div class="bits" id="bits"></div>
+                        <div class="read">
+                            <div class="main"><span data-i18n="rDec">Decimal</span><b id="dec">0</b></div>
+                            <div><span data-i18n="rHex">Hex</span><b id="hex">0</b></div>
+                            <div><span data-i18n="rOct">Octal</span><b id="oct">0</b></div>
+                        </div>
+                        <div class="row">
+                            <button class="small hot" id="chBtn" type="button">Challenge me</button>
+                            <button class="small" id="reset" type="button" data-i18n="reset">Reset</button>
+                        </div>
+                        <div class="chal" id="chal" hidden>
+                            <b id="chTarget"></b><b class="tm" id="chTime">10.0s</b>
+                            <div class="st" id="chStatus" role="status"></div>
+                        </div>
+                    </div>
+
+                    <div id="pGate" role="tabpanel" aria-labelledby="tabGate" hidden>
+                        <h2 data-i18n="labGate">Logic gate playground</h2>
+                        <p class="sub" data-i18n="labGateS">Pick a gate, then flip A and B. The matching row lights up.</p>
+                        <div class="gsel" id="gsel" role="group" aria-label="Gate type"></div>
+                        <div class="gio">
+                            <div class="ab">
+                                <button class="bit" id="inA" type="button" aria-pressed="false">0<span>A</span></button>
+                                <button class="bit" id="inB" type="button" aria-pressed="false">0<span>B</span></button>
+                            </div>
+                            <svg class="gsvg" id="gsvg" viewBox="10 8 192 84" role="img" aria-label="Logic gate symbol"></svg>
+                            <div class="bit lamp" id="lamp">0<span>Y</span></div>
+                        </div>
+                        <p class="gdesc" id="gdesc"></p>
+                        <table class="tt">
+                            <thead><tr><th>A</th><th>B</th><th>Y</th></tr></thead>
+                            <tbody id="tt"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="strip" id="strip" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <section id="quiz">
+            <div class="wrap quizgrid">
+                <div>
+                    <h2 class="big" data-i18n="zH">What's your ICT level?</h2>
+                    <p class="lead" data-i18n="zL">Ten questions, with an explanation after each one. At the end you'll know which topics to revise first.</p>
+                </div>
+                <div class="qcard" id="qcard"></div>
+            </div>
+        </section>
+
+        <section class="band" id="classes">
+            <div class="wrap">
+                <h2 class="big" data-i18n="cH">Two classes, one clear path</h2>
+                <p class="lead" data-i18n="cL">Every lesson links theory to practice, then to the way the exam asks the question.</p>
+                <div class="split">
+                    <div class="pane ol">
+                        <h3>O/L ICT</h3>
+                        <p class="gr" data-i18n="gr1">Grade 10 and 11</p>
+                        <ul>
+                            <li data-i18n="o1">Full syllabus in order</li>
+                            <li data-i18n="o2">Practical sessions on a computer</li>
+                            <li data-i18n="o3">Short notes after every lesson</li>
+                            <li data-i18n="o4">Model papers every month</li>
+                        </ul>
+                        <p class="pk" data-i18n="cPick">Choose your class</p>
+                        <div class="batches" data-level="ol"></div>
+                    </div>
+                    <div class="pane al">
+                        <h3>A/L ICT</h3>
+                        <p class="gr" data-i18n="gr2">Revision, theory and new batches</p>
+                        <ul>
+                            <li data-i18n="a1">Theory, MCQ and essay technique</li>
+                            <li data-i18n="a2">Programming and databases in depth</li>
+                            <li data-i18n="a3">Past papers with marking schemes</li>
+                            <li data-i18n="a4">Revision programme before the exam</li>
+                        </ul>
+                        <p class="pk" data-i18n="cPick">Choose your class</p>
+                        <div class="batches" data-level="al"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tutor">
+            <div class="wrap tutor">
+                <div>
+                    <img id="photo" alt="" width="320" height="380" hidden>
+                    <h2 class="big" data-i18n="tH">Taught by a working software engineer</h2>
+                    <p class="who" id="who" hidden><b id="tName"></b><span data-i18n="tRole">Software engineer and ICT tutor</span><span id="tQual"></span></p>
+                </div>
+                <dl class="why">
+                    <div><dt data-i18n="t1h">Real examples</dt><dd data-i18n="t1">Python, SQL and networks are taught the way they are used in real software work.</dd></div>
+                    <div><dt data-i18n="t2h">Exam practice every lesson</dt><dd data-i18n="t2">Each lesson ends with an exam-style question, not just notes.</dd></div>
+                    <div><dt data-i18n="t3h">Small batches</dt><dd><span data-i18n="t3">Every student gets to ask, and gets an answer.</span> <span id="maxS"></span></dd></div>
+                    <div><dt data-i18n="t4h">Progress for parents</dt><dd data-i18n="t4">A short WhatsApp message every month, with marks.</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="band" id="timetable">
+            <div class="wrap">
+                <h2 class="big" data-i18n="wH">Classes this week</h2>
+                <p class="lead" id="ttNote"></p>
+                <ul class="week" id="week"></ul>
+            </div>
+        </section>
+
+        <section id="fees">
+            <div class="wrap">
+                <h2 class="big" data-i18n="fH">Fees</h2>
+                <p class="lead" data-i18n="fL">Paid monthly. No registration fee.</p>
+                <div class="fees">
+                    <div class="fee trial"><span data-i18n="fT">Trial</span><b data-i18n="free">Free</b><p data-i18n="f3">your first class</p></div>
+                    <div class="fee"><span>O/L</span><b id="feeOl"></b><p data-i18n="f1">per month, notes included</p></div>
+                    <div class="fee"><span>A/L</span><b id="feeAl"></b><p data-i18n="f2">per month, theory and practical</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" id="syllabus">
+            <div class="wrap">
+                <h2 class="big" data-i18n="sH">What we cover</h2>
+                <p class="lead" data-i18n="sL">Choose your grade to see the official NIE units.</p>
+                <div class="flt" id="flt" role="group" aria-label="Grade"></div>
+                <p class="snote" id="sNote"></p>
+                <ul class="toc" id="toc"></ul>
+            </div>
+        </section>
+
+        <section id="free">
+            <div class="wrap">
+                <h2 class="big" data-i18n="rH">Free resources</h2>
+                <p class="lead" data-i18n="rL">Ask on WhatsApp and we send it straight to you.</p>
+                <div class="res">
+                    <div>
+                        <h3 data-i18n="r1h">Past Paper Guide</h3>
+                        <p data-i18n="r1p">How to read the questions, with the marking scheme broken down.</p>
+                        <a class="btn ink" data-wa="guideMsg" href="#join" data-i18n="rBtn">Get it on WhatsApp</a>
+                    </div>
+                    <div>
+                        <h3 data-i18n="r2h">Boolean and OSI sheet</h3>
+                        <p data-i18n="r2p">A one-page revision sheet for logic gates, Boolean laws and the OSI layers.</p>
+                        <a class="btn ink" data-wa="sheetMsg" href="#join" data-i18n="rBtn">Get it on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="band" id="faq">
+            <div class="wrap faq">
+                <h2 class="big" data-i18n="qH">Questions parents ask</h2>
+                <div>
+                    <details><summary data-i18n="q1">Which medium are the classes in?</summary><p data-i18n="a_1">Sinhala or English. Tell us which you prefer when you join.</p></details>
+                    <details><summary data-i18n="q2">Can my child join online?</summary><p data-i18n="a_2">Yes. Online classes run on Zoom, and enrolled students can get the recording.</p></details>
+                    <details><summary data-i18n="q3">Will you cover past papers?</summary><p data-i18n="a_3">Yes. We solve past papers all year, not only before the exam.</p></details>
+                    <details><summary data-i18n="q4">Who teaches the classes?</summary><p data-i18n="a_4">A practising software engineer, so Python, SQL, networking and systems design are explained with real-world examples.</p></details>
+                    <details><summary data-i18n="q5">How do parents get progress updates?</summary><p data-i18n="a_5">A short progress message on WhatsApp every month, with marks from the model papers.</p></details>
+                    <details><summary data-i18n="q6">How do I pay?</summary><p data-i18n="a_6">By cash or bank transfer at the start of each month.</p></details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" id="join">
+            <div class="wrap">
+                <h2 data-i18n="jH">Come to the first class free.</h2>
+                <p data-i18n="jP">Pick your class, then message us on WhatsApp.</p>
+                <div class="pick">
+                    <label><span data-i18n="jG">Class</span><select id="selGrade"></select></label>
+                    <label><span data-i18n="jM">Medium</span>
+                        <select id="selMed">
+                            <option value="si" data-i18n="mSi">Sinhala</option>
+                            <option value="en" data-i18n="mEn">English</option>
+                        </select></label>
+                </div>
+                <div class="row">
+                    <a class="btn ink" id="joinBtn" data-wa="join" href="#join">Message us on WhatsApp</a>
+                    <a class="btn line" id="callBtn" href="#join" data-i18n="call" hidden>Call us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><div class="wrap">PlayICT<span id="ftTown"></span>, <span data-i18n="country">Sri Lanka</span> <a id="ftMail" href="#top" hidden></a></div></footer>
+
+    <div class="sticky" id="sticky">
+        <span data-i18n="stk">Your first class is free</span>
+        <a class="btn" data-wa="join" href="#join">WhatsApp</a>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="i18n.js"></script>
+    <script src="questions.js"></script>
+    <script src="syllabus.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
